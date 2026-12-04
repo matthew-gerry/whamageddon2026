@@ -42,10 +42,51 @@ with fit parameters being the baseline hazard $\lambda_0$, the strength of weekl
 - From this fit, determine the weekly peak, and compare to time-agnostic aggregations of the elimination timeline data showing distribution across weekdays.
 
 
+### 3. Markov-modulated elimination process
+This is my favourite one. Rather than trying to fit the hazard to a sinusoid, which I find clunky, we assume each individual stochastically switches between a "safe" state $\mathcal{S}$ (characteristized by conditions in which there is no risk of hearing _Last Christmas_, e.g. at home the radio and tv off, social media not open), and a "danger" state $\mathcal{D}$ (conditions in which the invidual is exposed to potential _Wham!_, e.g., in the car with the radio on, or scrolling TikTok). The elimination process is characterized once again by a constant hazard $\lambda$, but now, only for individuals in state $\mathcal{D}$. We can think of this as a three-state Markov process with elimination represented by an absorbing state $\mathcal{X}$:
+```math
+\mathcal{S} \xrightleftharpoons[\beta]{\alpha} \mathcal{D} \xrightarrow{\lambda} \mathcal{X},
+```
+leaving us with three parameters to fit: $\alpha$, $\beta$, and $\lambda$.
+
+It would be a fair point to argue that transitions between $\mathcal{S}$ and $\mathcal{D}$ are not Markovian. I will help this a little bit by just removing the night from the analysis (not counting time between, say, 1 am and 8 am, towards survival times). It's still not a great assumption, though I argue TikTok/social media makes this assumption more true than it used to be--phone pickups can feel pretty random. Maybe someday I'll try fitting wait times for these transitions to gamma distributions or something, but this is getting pretty complicated as it is and I feel like we're flirting pretty heavily with the boundaries of tractability, especially given the data I'm expecting to get.
+
+The populations of the non-absorbing states evolve according to the master equation
+```math
+\frac{d}{dt} \begin{pmatrix} p_{\mathcal{S}}(t) \\ p_{\mathcal{D}}(t) \end{pmatrix} = \underbrace{ \begin{pmatrix} -\alpha & \beta \\ \alpha & -(\beta+\lambda) \end{pmatrix} }_{Q} \begin{pmatrix} p_{\mathcal{S}}(t) \\ p_{\mathcal{D}}(t) \end{pmatrix}.
+```
+Note that the operator $Q$ does not preserve probability, as the population gradually builds up in the absorbing state. Assuming that everyone begins in the safe state on the morning of day 1, we have an initial condition, and can solve for the populations $p_\mathcal{S}(t)$ and $p_\mathcal{D}(t)$ by taking the matrix exponentatial. From here, we obtain the survival probability,
+```math
+S(t; r_1,r_2) = p_\mathcal{S}(t) + p_\mathcal{D}(t) = \frac{r_2e^{-r_1t} - r_1e^{-r_2t}}{r_2 - 2_1},
+```
+where $r_1$ and $r_2$ are the eigenvalues of $Q$:
+```math
+r_{1,2} = \frac{\alpha+\beta+\lambda\pm\sqrt{(\alpha+\beta+\lambda)^2-4\alpha\lambda}}{2}.
+```
+
+Also, the probability to be eliminated at time $t$ is the time derivative of the population of $\mathcal{X}$, which is also the negative of the time derivative of $S(t)$:
+```math
+f(t; r_1,r_2) = \lambda p_{\mathcal{D}}(t) = \frac{r_1r_2}{r_2 - r_1}{e^{-r_1t} - e^{-r_2t}}.
+```
+
+The likelihood is then constructed in the usual way, with $N_{24}$ factors of the wait time distribution at elimination times, $f(t_i)$, and $N_0-N_{24}$ factors of the survival probability at the end of day 24. The resulting log-likelihood for the model parameters is
+```math
+\mathcal{l}(\alpha, \beta, \lambda) = \sum_{i=1}^{N_{24}}\log f(t_i; r_1,r_2) + (N_0 - N_{24})\log S(t=24; r_1,r_2)
+```
+
+This problem is underdetermined; the maximmum likelihood estimation here can only get us optimal values of $r_1$ and $r_2$. Given the initial condition that everyone starts in the safe state, the eigenvalues are related to the model parameters via
+```math
+\begin{aligned} r_1 + r_2 &= \alpha + \beta + \lambda \\ r_1r_2 &= \alpha\lambda.\end{aligned}
+```
+To get around this, I'd be willing to impose a value for $\beta$, obtained by asking the question, "Once in a state in which you are potentially exposed to hearing _Last Christmas_, what is the characteristic time to remain in that state before leaving?". E.g., what is the characteristic duration of a car ride, a visit to a store, or a TikTok viewing session? I'd pin it at something like 15-30 min to start, and go from there. A more sophisticated approach might be to try to optimize this value for the quality of the overall fit of the estimated survival probability function to the data.
+
+The great thing about this approach, in contrast to approach (1), is the changed meaning of $\lambda$: it is now literally the rate at which _Last Christmas_ plays (be that on the radio, social media, etc.), so from the data we collect, we can literally figure out how much this song is playing during the month of December, whether we're listening or not.
+
+
 ## Delivery-method based heterogeneity
 - Filter the dataset by delivery method of the fatal blow; assess whether each separate delivery method is better modelled as a linear pure-elimination process or a process with weekly periodicity.
 - Roll up to the weekly level, assess whether each delivery method's share of the eliminations evolved throughout the month. Attempt to explain this through external factors, such as the tendencies of radio stations to play certain songs earlier vs. later in the month, etc.
-
+- Building on the Markov-modulated elimination process approach, filtering by delivery method will allow us to get a more fine-grained picture of _Wham!_-prevalence across different modes. We can, for instance, carry out the fit once only for those eliminated by car radios, and again for those eliminated only by TikTok, and see how the individual hazard differs in each case. The hope is to zero in on a measure of literally how often this song plays/the definitive characteristic timescale over which you should expect to hear it, dependent on how what you're listening to!
 
 
 ## Hypothetical elimination forecasting
