@@ -3,6 +3,7 @@ To-do list:
 - Build the player and group name keys (to remain private; not to be committed) and configure code so names can be merged into the datasets if the keys are present.
 - Working with the dummy data:
     - Visualize the game results.
+        - Incorporate external events into the elimination timeline (e.g. Rockefeller tree lit at 10 pm on December 2nd).
     - Derive and plot the empirical the survival time and _Wham!_-time distribution functions.
     - Model the game as a three-state Markov-modulated elimination process.
         - Derive the individual hazard based on imposed values for the characteristic timescale to transition from the "danger" to "safe" state.
