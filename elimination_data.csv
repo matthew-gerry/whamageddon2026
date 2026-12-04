@@ -1,0 +1,25 @@
+player_id,group_id,day_num,time,delivery_method,location,participation_flag,whammed_flag
+player1,groupA,,,,,1,0
+player2,groupA,,,,,1,0
+player3,groupB,1,12:00,Car radio,Car,1,1
+player4,groupB,2,9:25,TikTok,Home,1,1
+player5,groupB,4,8:02,Spotify,Work,1,1
+player6,groupB,,,,,,
+player7,groupB,,,,,,
+player8,groupB,,,,,,
+player9,groupB,,,,,,
+player10,groupB,,,,,,
+player11,groupB,,,,,,
+player12,groupB,,,,,,
+player13,groupC,,,,,,
+player14,groupC,,,,,,
+player15,groupD,,,,,,
+player16,groupD,,,,,,
+player17,groupD,,,,,,
+player18,groupD,,,,,,
+player19,groupE,,,,,,
+player20,groupE,,,,,,
+player21,groupE,,,,,,
+player22,groupE,,,,,,
+player23,groupE,,,,,,
+player24,groupE,,,,,,
