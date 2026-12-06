@@ -1,6 +1,7 @@
 
 To-do list:
-- Build the player and group name keys (to remain private; not to be committed) and configure code so names can be merged into the datasets if the keys are present.
+- ~~Build the player and group name keys (to remain private; not to be committed) and configure code so names can be merged into the datasets if the keys are present.~~
+- Update the code to handle multi-person elimination events (redefine ranker, update timeline plot)
 - Working with the dummy data:
     - Visualize the game results.
         - Incorporate external events into the elimination timeline (e.g. Rockefeller tree lit at 10 pm on December 2nd).
