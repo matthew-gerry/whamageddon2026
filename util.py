@@ -61,4 +61,3 @@ def calculate_effective_time(timestamp: pd.Timestamp, night_bounds, start_timest
 
 
     return total_hours / day_duration
-

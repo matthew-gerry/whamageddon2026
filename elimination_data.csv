@@ -1,7 +1,7 @@
 player_id,group_id,day_num,time,delivery_method,location,participation_flag,whammed_flag
-player1,groupA,,,,,1,0
+player1,groupA,6,11:35,Radio,Store,1,1
 player2,groupA,,,,,1,0
-player3,groupB,1,12:00,Car radio,Car,1,1
+player3,groupB,1,12:00,Radio,Car,1,1
 player4,groupB,2,9:25,TikTok,Home,1,1
 player5,groupB,4,8:02,Spotify,Work,1,1
 player6,groupB,,,,,,
@@ -25,3 +25,4 @@ player23,groupE,,,,,,
 player24,groupE,,,,,,
 player25,groupC,5,9:42,TikTok,Home,1,1
 player26,groupC,,,,,,
+player27,groupC,6,10:00,Airplane,Airplane,1,1

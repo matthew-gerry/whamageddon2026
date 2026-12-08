@@ -10,7 +10,7 @@ player8,groupB,3,17:21,Radio,Store,1,1
 player9,groupB,3,22:48,TikTok,Home,1,1
 player10,groupC,,,,,0,
 player11,groupB,14,8:37,Radio,Car,1,1
-player12,groupC,,,,,1,0
+player12,groupC,14,8:37,Radio,Car,1,1
 player13,groupC,,,,,0,
 player14,groupA,20,19:55,TikTok,Home,1,1
 player15,groupB,,,,,1,0
@@ -18,4 +18,4 @@ player16,groupB,,,,,1,0
 player17,groupB,17,15:40,Radio,Store,1,1
 player18,groupC,24,13:09,Radio,Store,1,1
 player19,groupB,10,10:36,Spotify,Work,1,1
-player20,groupC,8,23:17,TikTok,Home,1,1
+player20,groupC,8,22:17,TikTok,Home,1,1
