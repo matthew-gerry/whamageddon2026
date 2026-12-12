@@ -1,6 +1,6 @@
 player_id,group_id,day_num,time,delivery_method,location,participation_flag,whammed_flag
 player1,groupA,6,11:35,Radio,Store,1,1
-player2,groupA,,,,,1,0
+player2,groupA,11,12:44,TikTok,Home,1,1
 player3,groupB,1,12:00,Radio,Car,1,1
 player4,groupB,2,9:25,TikTok,Home,1,1
 player5,groupB,4,8:02,Spotify,Work,1,1
@@ -8,12 +8,12 @@ player6,groupB,,,,,,
 player7,groupB,,,,,,
 player8,groupB,,,,,,
 player9,groupB,,,,,,
-player10,groupB,,,,,,
+player10,groupB,1,18:00,Spotify,Home,1,1
 player11,groupB,,,,,,
 player12,groupB,,,,,,
 player13,groupC,,,,,,
-player14,groupC,,,,,,
-player15,groupD,,,,,,
+player14,groupC,11,12:03,TikTok,Home,1,1
+player15,groupD,9,19:43,Spotify,Creativecode Meetup,1,1
 player16,groupD,,,,,,
 player17,groupD,,,,,,
 player18,groupD,,,,,,
@@ -21,8 +21,11 @@ player19,groupE,4,13:04,Movie Trailer,Home,1,1
 player20,groupE,4,13:04,Movie Trailer,Home,1,1
 player21,groupE,,,,,,
 player22,groupE,,,,,,
-player23,groupE,,,,,,
+player23,groupE,9,11:54,TikTok,Home,1,1
 player24,groupE,,,,,,
 player25,groupC,5,9:42,TikTok,Home,1,1
 player26,groupC,,,,,,
 player27,groupC,6,10:00,Airplane,Airplane,1,1
+player28,groupC,,,,,,
+player29,groupC,,,,,,
+player30,groupE,8,0:04,TikTok,Home,1,1
