@@ -5,12 +5,12 @@ player3,groupB,1,12:00,Radio,Car,1,1
 player4,groupB,2,9:25,TikTok,Home,1,1
 player5,groupB,4,8:02,Spotify,Work,1,1
 player6,groupB,,,,,,
-player7,groupB,,,,,,
+player7,groupB,12,12:30,Instagram Story,Home,1,1
 player8,groupB,,,,,,
 player9,groupB,,,,,,
 player10,groupB,1,18:00,Spotify,Home,1,1
-player11,groupB,,,,,,
-player12,groupB,,,,,,
+player11,groupB,12,15:35,Radio,Car,1,1
+player12,groupB,12,15:35,Radio,Car,1,1
 player13,groupC,,,,,,
 player14,groupC,11,12:03,TikTok,Home,1,1
 player15,groupD,9,19:43,Spotify,Creativecode Meetup,1,1
@@ -26,6 +26,6 @@ player24,groupE,,,,,,
 player25,groupC,5,9:42,TikTok,Home,1,1
 player26,groupC,,,,,,
 player27,groupC,6,10:00,Airplane,Airplane,1,1
-player28,groupC,,,,,,
-player29,groupC,,,,,,
+player28,groupC,12,13:49,Spotify,Restaurant,1,1
+player29,groupC,12,13:49,Spotify,Restaurant,1,1
 player30,groupE,8,0:04,TikTok,Home,1,1
