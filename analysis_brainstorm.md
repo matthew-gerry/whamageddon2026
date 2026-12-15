@@ -57,7 +57,7 @@ The populations of the non-absorbing states evolve according to the master equat
 ```
 Note that the operator $Q$ does not preserve probability, as the population gradually builds up in the absorbing state. Assuming that everyone begins in the safe state on the morning of day 1, we have an initial condition, and can solve for the populations $p_\mathcal{S}(t)$ and $p_\mathcal{D}(t)$ by taking the matrix exponentatial. From here, we obtain the survival probability,
 ```math
-S(t; r_1,r_2) = p_\mathcal{S}(t) + p_\mathcal{D}(t) = \frac{r_2e^{-r_1t} - r_1e^{-r_2t}}{r_2 - 2_1},
+S(t; r_1,r_2) = p_\mathcal{S}(t) + p_\mathcal{D}(t) = \frac{r_2e^{-r_1t} - r_1e^{-r_2t}}{r_2 - r_1},
 ```
 where $r_1$ and $r_2$ are the eigenvalues of $Q$:
 ```math
@@ -71,7 +71,7 @@ f(t; r_1,r_2) = \lambda p_{\mathcal{D}}(t) = \frac{r_1r_2}{r_2 - r_1}{e^{-r_1t} 
 
 The likelihood is then constructed in the usual way, with $N_{24}$ factors of the wait time distribution at elimination times, $f(t_i)$, and $N_0-N_{24}$ factors of the survival probability at the end of day 24. The resulting log-likelihood for the model parameters is
 ```math
-\mathcal{l}(\alpha, \beta, \lambda) = \sum_{i=1}^{N_{24}}\log f(t_i; r_1,r_2) + (N_0 - N_{24})\log S(t=24; r_1,r_2)
+\mathcal{l}(r_1, r_2) = \sum_{i=1}^{N_{24}}\log f(t_i; r_1,r_2) + (N_0 - N_{24})\log S(t=24; r_1,r_2)
 ```
 
 This problem is underdetermined; the maximmum likelihood estimation here can only get us optimal values of $r_1$ and $r_2$. Given the initial condition that everyone starts in the safe state, the eigenvalues are related to the model parameters via
