@@ -10,7 +10,7 @@ To-do list:
         - Derive the individual hazard based on imposed values for the characteristic timescale to transition from the "danger" to "safe" state.
         - Visualize the fit of the survival time estimates to the empirical data.
     - Re-fit the model with granularity at the delivery method-level, analyze how dynamics compare between the delivery methods.
-    - Disregarding _Wham!_-time statistics, conduct some overall aggregations pertaining to delivery method to get a picture of how they compare.
+    - ~~Disregarding _Wham!_-time statistics, conduct some overall aggregations pertaining to delivery method and location to get a picture of how they compare.~~
     - Develop _Wham!_ forecaster: create a function to sample the survival probability function, constrained to time values greater than 24 days, to predict would-be elimination events for the surviving players, were the game to hypothetically continue.
 
 - Late December: run the analysis with the real data from the game results.
