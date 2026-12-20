@@ -61,3 +61,24 @@ def calculate_effective_time(timestamp: pd.Timestamp, night_bounds, start_timest
 
 
     return total_hours / day_duration
+
+def calculate_timestamp_from_effective_time(effective_time: float, night_bounds, start_timestamp = "2026-12-01 00:00") -> pd.Timestamp:
+    ''' Convert effective days back to a timestamp, skipping the excluded night hours. '''
+
+    # Define the start and end of the night period
+    night_bounds = [datetime.strptime(bound, "%H:%M").time() for bound in night_bounds]
+    night_start, night_end = [
+        bound.hour + bound.minute / 60
+        for bound in night_bounds
+    ]
+
+    night_duration = (night_end - night_start) % 24
+    full_days = floor(effective_time)
+    hours = (effective_time - full_days) * (24 - night_duration)
+    if night_start <= night_end:
+        if hours >= night_start:
+            hours += night_duration
+    else:
+        hours += night_end
+
+    return pd.Timestamp(start_timestamp) + pd.Timedelta(days=full_days, hours=hours)
