@@ -1,31 +1,32 @@
 player_id,group_id,day_num,time,delivery_method,location,participation_flag,whammed_flag
 player1,groupA,6,11:35,Radio,Store,1,1
 player2,groupA,11,12:44,TikTok/Instagram,Home,1,1
-player3,groupB,1,12:00,Radio,Car,1,1
-player4,groupB,2,9:25,TikTok/Instagram,Home,1,1
-player5,groupB,4,8:02,Spotify,Work,1,1
-player6,groupB,,,,,,
-player7,groupB,12,12:30,TikTok/Instagram,Home,1,1
-player8,groupB,,,,,,
-player9,groupB,,,,,1,0
-player10,groupB,1,18:00,Spotify,Home,1,1
-player11,groupB,12,15:35,Radio,Car,1,1
-player12,groupB,12,15:35,Radio,Car,1,1
-player13,groupC,,,,,,
-player14,groupC,11,12:03,TikTok/Instagram,Home,1,1
-player15,groupD,9,19:43,Spotify,Creativecode Meetup,1,1
-player16,groupD,,,,,,
-player17,groupD,,,,,,
-player18,groupD,,,,,,
-player19,groupE,4,13:04,Movie Trailer,Home,1,1
-player20,groupE,4,13:04,Movie Trailer,Home,1,1
-player21,groupE,,,,,,
-player22,groupE,18,14:20,Spotify,Volleyball Practice,1,1
-player23,groupE,9,11:54,TikTok/Instagram,Home,1,1
-player24,groupE,,,,,,
-player25,groupC,5,9:42,TikTok/Instagram,Home,1,1
-player26,groupC,16,8:43,Radio,Restaurant/Cafe,1,1
-player27,groupC,6,10:00,Airplane,Airplane,1,1
-player28,groupC,12,13:49,Spotify,Restaurant/Cafe,1,1
-player29,groupC,12,13:49,Spotify,Restaurant/Cafe,1,1
-player30,groupE,8,0:04,TikTok/Instagram,Home,1,1
+player3,groupA,1,12:00,Radio,Car,1,1
+player4,groupA,2,9:25,TikTok/Instagram,Home,1,1
+player5,groupA,4,8:02,Spotify,Work,1,1
+player6,groupA,,,,,1,0
+player7,groupA,12,12:30,TikTok/Instagram,Home,1,1
+player8,groupA,,,,,1,0
+player9,groupA,,,,,1,0
+player10,groupA,1,18:00,Spotify,Home,1,1
+player11,groupA,12,15:35,Radio,Car,1,1
+player12,groupA,12,15:35,Radio,Car,1,1
+player13,groupB,,,,,1,0
+player14,groupB,11,12:03,TikTok/Instagram,Home,1,1
+player15,groupB,9,19:43,Spotify,Creativecode Meetup,1,1
+player16,groupB,,,,,0,
+player17,groupB,,,,,1,0
+player18,groupB,,,,,0,
+player19,groupB,4,13:04,Movie Trailer,Home,1,1
+player20,groupB,4,13:04,Movie Trailer,Home,1,1
+player21,groupB,,,,,1,0
+player22,groupB,18,14:20,Spotify,Volleyball Practice,1,1
+player23,groupB,9,11:54,TikTok/Instagram,Home,1,1
+player24,groupB,19,21:00,Spotify,Home,1,1
+player25,groupB,5,9:42,TikTok/Instagram,Home,1,1
+player26,groupB,16,8:43,Radio,Restaurant/Cafe,1,1
+player27,groupB,6,10:00,Airplane,Airplane,1,1
+player28,groupB,12,13:49,Spotify,Restaurant/Cafe,1,1
+player29,groupB,12,13:49,Spotify,Restaurant/Cafe,1,1
+player30,groupB,8,0:04,TikTok/Instagram,Home,1,1
+player31,groupB,,,,,1,0
